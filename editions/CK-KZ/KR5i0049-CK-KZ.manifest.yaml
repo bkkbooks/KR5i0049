@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR5i0049/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5i0049/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 呂帝文集
+  date: '2015-08-29 17:52:50.494484'
+  source:
+    repository: kanripo
+    path: KR5i0049
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0049_001-CK-KZ.yaml, hash: 'sha256:7c67500046daad42df33d9a220832e813a4179d97d9dc5e4c1b75165bb4a227e'}
+  - {seq: 2, filename: KR5i0049_002-CK-KZ.yaml, hash: 'sha256:9cef7480a7ca364a81b1b8906653103dcbcd6f8d13bd607e5ff1c22fcdcbacd5'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0049_001-CK-KZ.markers.yaml, hash: 'sha256:3c4ffb6f53bb2002e3af1821f2aced3e4358253db138e732712bb14cf0a6029f'}
+  - {seq: 2, role: markers, filename: assets/KR5i0049_002-CK-KZ.markers.yaml, hash: 'sha256:2a925a8f547f6cf8046a6f43f7bb41066bc77911991c4ccb4aaf5e46d1ae36cc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0049_01p001a
+    span:
+    - body
+    - 0
+    - 845
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: CK-KZ_KR5i0049_02p001a
+    span:
+    - body
+    - 0
+    - 42351
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:ee05e08238aa467b546cc2e3409fbe8e6893b0077b02ea34db0e32927d244d09

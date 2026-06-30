@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR5i0049/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5i0049/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 呂帝文集
+  date: '2015-08-29 17:52:50.494484'
+  source:
+    repository: kanripo
+    path: KR5i0049
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0049_001-YP-C.yaml, hash: 'sha256:6328219dda86ffca34b1c7b75513708fd0466422b6d6bd7884bb56007c845c19'}
+  - {seq: 2, filename: KR5i0049_002-YP-C.yaml, hash: 'sha256:d6f039cc57787dc99060f7656561393c17142cfc4ec6adc0880e27d89c8469f1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0049_001-YP-C.markers.yaml, hash: 'sha256:acb3d6d83772968c448f93d5c5e610028ccf77bccd5855460c0f2eb3520bbe64'}
+  - {seq: 2, role: markers, filename: assets/KR5i0049_002-YP-C.markers.yaml, hash: 'sha256:d326868acf3cbbd4d226cdaa438ac792f2ddae837101ba833a2bc6c6b47cfb85'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: YP-C_KR5i0049_13shiji-05-0001a
+    span:
+    - body
+    - 0
+    - 845
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: YP-C_KR5i0049_13shiji-05-0007b
+    span:
+    - body
+    - 0
+    - 42355
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:4b338beb61a222baeefe9365a109ca756bf4d27f3fe6f6cac5a8bd09dedb41b9
